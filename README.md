@@ -66,11 +66,16 @@ padang-restaurant/
 
 ## Catatan Proses
 
+1. Anggota 4 laptopnya rusak, solusinya adalah menunggu servisnya selesai tanpa mengambil pekerjaannya dahulu. 
+2. Anggota 2 dan 3 sedikit kurang bisa menggunakan git untuk kolaborasi, jadi selaku yang mengerti, mengajarkan mereka perlahan sampai melakukan create pull request.
+3. Salah mengisi README.md karena kurangnya komunikasi dan Anggota 1 secara tidak sadar push pekerjaan yang seharusnya di branch ke main, sehingga kami memutuskan membuat repo baru dan file baru dan semua informasi dan foto kami taruh di word dan drive agar tidak ada kesalahan informasi.
+4. Anggota yang tidak melakukan perbaikan kecil seperti yang diminta akan di perbaiki oleh ketua.
+
 ---
 
 ## Refleksi Tiap Anggota
 
-1. Kalven Mablevin:
+1. Kalven Mablevin: Bagian yang sulit adalah git dan github, saya belajar cara batalkan commit yang belum di push ke github dan cara mengecek status, log, dan menarik perubahan baru dari github. Kalau dari HTML dan CSS tidak ada kesulitan.
 2. Steven Salomo Liftra Maro:
 3. Sean Thomas Lie:
 4. Grace Lieny Valentine:
