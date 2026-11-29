@@ -72,5 +72,5 @@ padang-restaurant/
 1. Kalven Mablevin:
 2. Steven Salomo Liftra Maro:
 3. Sean Thomas Lie:
-4. Grace Lieny Valentine:
+4. Grace Lieny Valentine: Saya sudah mengerjakan proyek sesuai instruksi.
 
