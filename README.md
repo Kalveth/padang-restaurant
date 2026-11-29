@@ -80,6 +80,7 @@ padang-restaurant/
 
 1. Kalven Mablevin:
 2. Steven Salomo Liftra Maro:
-3. Sean Thomas Lie:
+3. Sean Thomas Lie:menurut sya materi ini lumayan susah dan pengegerjaan soal ini,tapi karena pengerjaan nya secara berkelompok pengerjaaan ini menjadi lebih gampang dan juga anggota kelompok membantu sya dalam mengerjakan tugas ini
+
 4. Grace Lieny Valentine:
 
