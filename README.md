@@ -73,10 +73,20 @@ padang-restaurant/
 
 ---
 
+### Produtcs
+
+1.gambar ayam pop: google
+2.gambar ayam goreng lengkuas:google
+3.gambar perkedel kentang: google
+4.gambar rendang sapi:google
+5.gambat telur dadar padang; google
+6.gambar sayur nangka: google
+
 ## Refleksi Tiap Anggota
 
 1. Kalven Mablevin: Bagian yang sulit adalah git dan github, saya belajar cara batalkan commit yang belum di push ke github dan cara mengecek status, log, dan menarik perubahan baru dari github. Kalau dari HTML dan CSS tidak ada kesulitan.
 2. Steven Salomo Liftra Maro:
-3. Sean Thomas Lie:
+3. Sean Thomas Lie:menurut sya materi ini lumayan susah dan pengegerjaan soal ini,tapi karena pengerjaan nya secara berkelompok pengerjaaan ini menjadi lebih gampang dan juga anggota kelompok membantu sya dalam mengerjakan tugas ini
+
 4. Grace Lieny Valentine:
 
